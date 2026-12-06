@@ -29,14 +29,14 @@ I ***also*** work as an independent security researcher. My research includes:
 HTB Malware Analysis Sherlock - [Loggy](https://app.hackthebox.com/sherlocks/Loggy) & [Malevolent ModMaker](https://app.hackthebox.com/sherlocks/Malevolent%20ModMaker)
 
 ## Skills
-My background is in DFIR and CTI. Since then I've expanded into reverse engineering, malware research, software supply chain security (SBOM and dependency analysis), cyber risk analysis, ethical hacking, Infrastructure-as-Code (IaC), AI and LLM engineering, and programming/scripting (primarily Go & HCL).
+My background is in DFIR and CTI. Since then I've expanded into reverse engineering, malware research, software supply chain security (SBOM and dependency analysis), cyber risk analysis, ethical hacking, Infrastructure-as-Code (IaC), cloud security (Azure and Entra ID attack paths), AI and LLM engineering, and programming/scripting (primarily Go & HCL).
 
 ## Certifications 
 Defensive Security - 
 [GCTI](https://www.giac.org/certifications/cyber-threat-intelligence-gcti/)
 
 Offensive Security - 
-[HTB CPTS](https://academy.hackthebox.com/preview/certifications/htb-certified-penetration-testing-specialist)
+[HTB CPTS](https://academy.hackthebox.com/preview/certifications/htb-certified-penetration-testing-specialist) | [OASP](https://cloudbreach.io/courses/breaching-azure)
 
 Cloud & AI - 
 [CCSK](https://cloudsecurityalliance.org/education/ccsk) | [TAISE](https://cloudsecurityalliance.org/education/taise)
