@@ -36,7 +36,10 @@ Defensive Security -
 [GCTI](https://www.giac.org/certifications/cyber-threat-intelligence-gcti/)
 
 Offensive Security - 
-[HTB CPTS](https://academy.hackthebox.com/preview/certifications/htb-certified-penetration-testing-specialist) | [OASP](https://cloudbreach.io/courses/breaching-azure)
+[HTB CPTS](https://academy.hackthebox.com/preview/certifications/htb-certified-penetration-testing-specialist)
+
+Offensive Cloud - 
+[OASP](https://cloudbreach.io/courses/breaching-azure) | [MCRTA](https://cyberwarfare.live/product/multi-cloud-red-team-analyst-mcrta/)
 
 Cloud & AI - 
 [CCSK](https://cloudsecurityalliance.org/education/ccsk) | [TAISE](https://cloudsecurityalliance.org/education/taise)
